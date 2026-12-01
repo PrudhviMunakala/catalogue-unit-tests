@@ -1,0 +1,9 @@
+name: nodejs-pipeline
+on: push
+
+jobs:
+  feature-pipeline:
+    uses: prudhvimuunakala/github-actions/.github/workflows/nodejsekspipeline.yaml@main
+    with:
+      projectName: roboshop
+      componentName: frontend
