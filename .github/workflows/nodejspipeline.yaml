@@ -1,8 +1,9 @@
 name: nodejs-pipeline
-on: push
+on: workflow_dispatch
 
 jobs:
   feature-pipeline:
+    if: github.ref_name != 'main'
     uses: prudhvimuunakala/github-actions/.github/workflows/nodejsekspipeline.yaml@main
     with:
       projectName: roboshop
